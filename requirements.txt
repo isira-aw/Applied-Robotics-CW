@@ -1,0 +1,23 @@
+# Phase 1 (laptop) dependencies. Install with: pip install -r requirements.txt
+
+# Core maths and signal processing
+numpy>=1.26
+scipy>=1.11            # high-pass filter, mel filterbank helpers
+
+# Audio I/O
+soundfile>=0.12        # read/write .wav
+sounddevice>=0.4       # record from the laptop microphone
+
+# CNN baseline (CPU build is enough)
+torch>=2.2
+
+# Evaluation plots
+matplotlib>=3.8
+
+# Local speech-to-text and the web page
+faster-whisper>=1.0
+fastapi>=0.110
+uvicorn[standard]>=0.29   # includes WebSocket support
+
+# Tests
+pytest>=8.0

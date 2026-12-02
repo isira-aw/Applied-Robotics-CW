@@ -1,0 +1,26 @@
+# Datasets, recordings, trained models, results and transcripts
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Model files (in case any end up outside data/)
+*.pt
+*.pth
+*.npy
+*.npz
+
+# ESP-IDF build output (Phase 2)
+firmware/**/build/
+firmware/**/sdkconfig.old
+firmware/**/managed_components/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
